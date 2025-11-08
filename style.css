@@ -1,0 +1,23 @@
+.parent{
+  background-color: brown;
+ position: relative; 
+width: 200px;
+height: 100px;
+
+}
+
+.child{
+     background-color: aqua;
+     /* position: absolute; */
+}
+
+.child2{
+    background-color: blue;
+    /* position: absolute; */
+}
+
+.child3{
+    background-color: red;
+    color: aqua;
+     position: absolute; */
+}
